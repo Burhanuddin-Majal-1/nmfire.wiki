@@ -25,4 +25,4 @@
 # Developers And Maintainers
 
 - This Website is Developed And Maintained By [Burhanuddin Majal](https://mbhouse.dpdns.org)
-- Please Read [License](https://github.com/burhanuddin-majal-1/nmfire/LICENSE) for better understanding
+- Please Read [License](https://github.com/Burhanuddin-Majal-1/nmfire/blob/main/LICENSE) for better understanding
