@@ -1,4 +1,4 @@
-# NM FIRE
+# NM FIRE Pakistan
 
 *Official Documentation*
 
@@ -19,3 +19,9 @@
 [Official Website](https://nmfirepumpspakistan.com/)
 
 [GitHub Repository](https://github.com/Burhanuddin-Majal-1/nmfire)
+
+---
+
+# Developers And Maintainers
+
+- This Website is Developed And Maintained By [Burhanuddin Majal](https://mbhouse.dpdns.org)
