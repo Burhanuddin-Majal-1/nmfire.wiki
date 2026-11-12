@@ -1,4 +1,4 @@
-# NM FIRE Pakistan
+# NM FIRE Pakistan 🔥
 
 *Official Documentation*
 
@@ -25,3 +25,4 @@
 # Developers And Maintainers
 
 - This Website is Developed And Maintained By [Burhanuddin Majal](https://mbhouse.dpdns.org)
+- Please Read [License](https://github.com/burhanuddin-majal-1/nmfire/LICENSE) for better understanding
